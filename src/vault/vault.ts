@@ -1,1 +1,3 @@
-import {encrypt} from '../crypto/crypto'; export class Vault{async add(issuer:string,secret:string,password:string){const enc=await encrypt(secret,password); const data=await chrome.storage.local.get(['vault']); const vault=data.vault||[]; vault.push({issuer,...enc,createdAt:new Date().toISOString()}); await chrome.storage.local.set({vault});}}
+// Legacy module intentionally excluded. Use application/usecases and
+// src/infrastructure/storage/ChromeStorageRepository.ts instead.
+export {};

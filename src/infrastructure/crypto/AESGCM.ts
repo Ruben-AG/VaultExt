@@ -1,1 +1,1 @@
-export async function encrypt(text:string,key:CryptoKey){const iv=crypto.getRandomValues(new Uint8Array(12));const c=await crypto.subtle.encrypt({name:'AES-GCM',iv},key,new TextEncoder().encode(text));return {iv:btoa(String.fromCharCode(...iv)),cipher:btoa(String.fromCharCode(...new Uint8Array(c)))};}
+export { enc as encrypt, dec as decrypt } from './AES';
