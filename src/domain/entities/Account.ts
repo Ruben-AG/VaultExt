@@ -1,0 +1,1 @@
+export interface Account{id:string;issuer:string;accountName:string;cipher:string;iv:string;createdAt:string;}

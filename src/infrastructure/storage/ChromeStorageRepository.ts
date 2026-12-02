@@ -1,0 +1,1 @@
+export class ChromeStorageRepository{async load(){return (await chrome.storage.local.get(['vault'])).vault??null;} async save(v:any){await chrome.storage.local.set({vault:v});}}

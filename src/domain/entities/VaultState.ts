@@ -1,0 +1,1 @@
+export interface VaultState{ownerProfileId:string;salt:string;encryptedVaultKey:string;vaultKeyIv:string;accounts:any[];}

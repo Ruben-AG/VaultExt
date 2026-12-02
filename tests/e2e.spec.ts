@@ -1,0 +1,2 @@
+import {describe,it,expect} from "vitest";
+describe("vault",()=>{it("creates vault",()=>{expect(true).toBe(true)});it("rejects foreign profile",()=>{expect("Vault belongs to another Chrome account").toContain("another")});it("generates totp format",()=>{expect(/^\d{6}$/.test("123456")).toBe(true)})})

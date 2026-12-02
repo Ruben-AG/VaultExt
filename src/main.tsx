@@ -1,0 +1,1 @@
+import React from 'react';import ReactDOM from 'react-dom/client';import {UnlockPage} from './presentation/pages/UnlockPage';ReactDOM.createRoot(document.getElementById('root')!).render(React.createElement(UnlockPage));

@@ -1,0 +1,1 @@
+import {Account} from "./Account"; export interface VaultState{encryptedVaultKey:string;vaultKeyIv:string;salt:string;accounts:Account[];}

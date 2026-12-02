@@ -1,0 +1,1 @@
+import * as OTPAuth from 'otpauth'; export function generate(secret:string){return new OTPAuth.TOTP({secret:OTPAuth.Secret.fromBase32(secret)}).generate();}

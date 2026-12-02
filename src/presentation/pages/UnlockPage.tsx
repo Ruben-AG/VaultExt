@@ -1,0 +1,1 @@
+import React,{useState} from 'react'; export function UnlockPage(){const [p,setP]=useState(''); return <div><h2>VaultExt</h2><input type='password' value={p} onChange={e=>setP(e.target.value)} placeholder='Master Password'/><button>Unlock</button></div>;}

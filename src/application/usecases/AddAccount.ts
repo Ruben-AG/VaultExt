@@ -1,0 +1,1 @@
+import {enc} from '../../infrastructure/crypto/AES'; export async function addAccount(secret:string,vaultKey:CryptoKey){return enc(secret,vaultKey);}

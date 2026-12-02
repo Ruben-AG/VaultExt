@@ -1,0 +1,1 @@
+export class ChromeIdentityProvider{async getProfileId(){const p=await chrome.identity.getProfileUserInfo(); return p.id;}}
